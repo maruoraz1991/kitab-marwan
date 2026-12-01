@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كتاب مروان - الويب كامل</title>
+<style>
+body{font-family:system-ui;background:#fff;color:#111;padding:16px;line-height:1.9}
+h1{font-size:28px} h2{font-size:22px;color:#0a7}
+.box{background:#f2f2f2;padding:12px;border-radius:12px;margin:12px 0}
+code{background:#111;color:#0f0;padding:8px;display:block;border-radius:8px;direction:ltr;text-align:left}
+img{width:100%;border-radius:12px}
+</style>
+</head>
+<body>
+<h1>كتاب مروان - الويب كامل</h1>
+<p>كتاب مفصل مع صور توضيحية ومختبرات وترجمة للمصطلحات</p>
+<h2>الفصل 1: شلون يشتغل الويب؟ How Web Works</h2>
+<div class="box">
+<b>المتصفح Browser:</b> البرنامج الي تفتح بيه المواقع مثل سفاري<br>
+<b>الخادم Server:</b> الكمبيوتر الي بيه الموقع<br>
+<b>الطلب Request:</b> انت تطلب صفحة<br>
+<b>الاستجابة Response:</b> الخادم يدزلك الصفحة
+</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Client-server-model.svg" alt="Client Server">
+<h2>الفصل 2: SQL Injection</h2>
+<div class="box">
+<b>SQL Injection:</b> حقن قواعد البيانات<br>
+مثال: اذا كتبت <b>' OR '1'='1</b> راح تدخل بدون باسورد لان الشرط يصير دائما صح
+</div>
+<code>' OR '1'='1</code>
+<h2>الفصل 3: Blind SQL Injection</h2>
+<div class="box">
+<b>Blind:</b> اعمى يعني ما تشوف البيانات<br>
+<b>Conditional Responses:</b> استجابات مشروطة، اذا سؤالك صح تطلع Welcome back واذا غلط تختفي
+</div>
+<h2>مختبر تطبيقي</h2>
+<p>روح لموقع PortSwigger وحل مختبر Blind</p>
+<p>يتبع... راح نضيف باقي الفصول هنا</p>
+</body>
+</html>
